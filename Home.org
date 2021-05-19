@@ -1,0 +1,12 @@
+Welcome to my dotspacemacs wiki!
+
+This wiki contains a list of random Spacemacs notes
+
+* PDF-tools 
+** imenu
+In some pdf's =imenu= does not work automatically and instead, when trying to use it, prints the following warning message:
+#+BEGIN_QUOTE
+imenu-default-create-index-function: imenu unavailable: "This buffer cannot use ‘imenu-default-create-index-function’"
+#+END_QUOTE
+
+To make it work try to run =M-x pdf-outline-imenu-enable=.
